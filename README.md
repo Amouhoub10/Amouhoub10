@@ -1,16 +1,23 @@
-## Hi there 👋
+# Abderrahmane Mouhoub
 
-<!--
-**Amouhoub10/Amouhoub10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-stack web developer · React, TypeScript, Laravel, and MySQL**
 
-Here are some ideas to get you started:
+[Portfolio](https://mouhoubportfolio.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/abderrahmane-mouhoub-a601912bb/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected work
+
+### ScanEat | QR ordering for restaurants
+I co-developed a system that lets diners scan a table’s QR code, browse the menu, and order from their phones. Restaurant staff can manage incoming orders in real time.
+
+**Tech:** React, Laravel, MySQL, WebSockets  
+**Source:** Private team repository.
+
+### AI Virtual Sunglasses Try-On | Real-time computer vision
+I built a browser-based try-on that uses MediaPipe facial landmarks to keep sunglasses aligned as the user moves. Users can adjust the fit and save a photo.
+
+**Tech:** React, JavaScript, MediaPipe
+
+### KitchenFit | Healthy meal subscriptions
+I built a site for customizing meal plans, searching recipes, and exploring calorie suggestions.
+
+[Live site](https://kitchenfit.netlify.app/) · [Source code](https://github.com/Amouhoub10/KitchenFit)
